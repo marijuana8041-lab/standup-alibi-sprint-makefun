@@ -8,7 +8,7 @@ The funniest one-line excuse for missing the morning standup, in 180 characters 
 
 The entry:
 
-> I was abducted by my own bed. Negotiations broke down around the third snooze, and the blanket refused to release me until I promised it a nap.
+> I was abducted by my own bed. Negotiations broke down at the third snooze, and the blanket only released me after I promised it a nap.
 
 ## Run it
 

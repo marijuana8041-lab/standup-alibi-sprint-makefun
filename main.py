@@ -8,7 +8,7 @@ Deterministic, standard library only, no network access.
 import os
 from pathlib import Path
 
-ENTRY = "I was abducted by my own bed. Negotiations broke down around the third snooze, and the blanket refused to release me until I promised it a nap."
+ENTRY = "I was abducted by my own bed. Negotiations broke down at the third snooze, and the blanket only released me after I promised it a nap."
 
 MAX_CHARS = 180
 
